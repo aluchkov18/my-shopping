@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-02",
+ "city": "Велес",
+ "requests": 12,
+ "changes": 573,
+ "price_spread_within_chain": {
+  "kam": {
+   "stores": 3,
+   "products_in_2plus_stores": 1724,
+   "same_price_everywhere": 1724
+  }
+ },
+ "stores": [
+  {
+   "chain": "zito",
+   "store_id": "",
+   "store": "",
+   "status": "failed",
+   "rows": 0,
+   "error": "SSLError: HTTPSConnectionPool(host='zito.proverkanaceni.mk', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+  },
+  {
+   "chain": "stokomak",
+   "store_id": "",
+   "store": "",
+   "status": "failed",
+   "rows": 0,
+   "error": "SSLError: HTTPSConnectionPool(host='stokomak.proverkanaceni.mk', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+  },
+  {
+   "chain": "kam",
+   "store_id": "40",
+   "store": "Велес",
+   "rows": 1669,
+   "status": "ok",
+   "duplicates": 0,
+   "discounts": 70,
+   "expected": null,
+   "updated": "02.12.2026 5:46:26AM",
+   "stale": false,
+   "first_read": false,
+   "seconds": 13.7
+  },
+  {
+   "chain": "kam",
+   "store_id": "94",
+   "store": "Велес",
+   "rows": 1870,
+   "status": "ok",
+   "duplicates": 0,
+   "discounts": 75,
+   "expected": null,
+   "updated": "02.12.2026 5:56:20AM",
+   "stale": false,
+   "first_read": false,
+   "seconds": 14.3
+  },
+  {
+   "chain": "kam",
+   "store_id": "61",
+   "store": "Велес",
+   "rows": 1671,
+   "status": "ok",
+   "duplicates": 0,
+   "discounts": 72,
+   "expected": null,
+   "updated": "02.12.2026 5:50:11AM",
+   "stale": false,
+   "first_read": false,
+   "seconds": 13.1
+  },
+  {
+   "chain": "ramstore",
+   "store_id": "ramstor-veles",
+   "store": "ramstor-veles",
+   "rows": 6225,
+   "status": "ok",
+   "duplicates": 0,
+   "discounts": 962,
+   "expected": null,
+   "updated": "02.12.2026 4:00AM",
+   "stale": false,
+   "first_read": false,
+   "seconds": 2.3
+  }
+ ]
+}
